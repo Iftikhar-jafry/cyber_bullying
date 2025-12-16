@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Bully Shield AI",
+  "version": "2.0",
+  "description": "AI-Powered Cyberbullying Detection & Highlighting",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["content.css"], 
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/* ================= WEBPAGE HIGHLIGHT STYLES ================= */
+.bully-highlight {
+    background-color: rgba(255, 0, 0, 0.15);
+    border-bottom: 3px solid #ff3333;
+    color: #ff0000 !important;
+    font-weight: 700;
+    border-radius: 3px;
+    padding: 0 2px;
+    cursor: help;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.2);
+}
